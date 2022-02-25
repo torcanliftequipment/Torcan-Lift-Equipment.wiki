@@ -1,3 +1,3 @@
-Are you in search of high-end equipment for your construction site? Check out the official website of Torcan Lift Equipment where **Genie for sale** (https://torcanlift.com/genie-boom-rental-service-tried-hiring-boom-lift/) is listed online with details on models and specification. You can buy or hire them online. Call us at (416) 743 2500 for more details.
+Are you in search of high-end equipment for your construction site? Check out the official website of Torcan Lift Equipment where Genie for sale is listed online with details on models and specification. You can buy or hire them online. Call us at (416) 743 2500 for more details. For more details please visit: https://torcanlift.com/genie-boom-rental-service-tried-hiring-boom-lift/
 
 ![](https://torcanlift.com/wp-content/uploads/2016/12/Scissor-and-Boom-Lift-IPAF-Training.jpg)
